@@ -11,7 +11,7 @@ st.set_page_config(
 )
 
 MODEL_PATHS = {
-    "Random Forest (Comparison — Best ROC-AUC 0.7216)": Path("models_pipeline.joblib"),
+    "Random Forest (Comparison — Best ROC-AUC 0.7216)": Path("model_pipeline.joblib"),
     "Logistic Regression (Primary Baseline — ROC-AUC 0.6244)": Path("models/logreg_full_pipeline.joblib"),
 }
 
